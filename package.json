@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@tsconfig/node16": "^16.1.9",
+    "@tsconfig/node16": "^16.1.10",
     "@types/http-errors": "^2.0.5",
     "@types/node": "^26.6.6",
     "@types/sinon": "^22.0.2",
