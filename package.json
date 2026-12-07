@@ -28,7 +28,7 @@
     "eslint": "^10.15.0",
     "globals": "^17.14.0",
     "playwright-chromium": "^1.65.1",
-    "prettier": "^3.9.8",
+    "prettier": "^3.10.2",
     "sinon": "^22.1.0",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.9.2"
