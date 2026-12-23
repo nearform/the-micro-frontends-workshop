@@ -12,6 +12,10 @@ updates:
         # This exception should be removed as part of https://github.com/nearform/the-micro-frontends-workshop/issues/32
       - dependency-name: "@module-federation/nextjs-mf"
         versions: ["6.x", "7.x"]
+        # typescript-eslint requires typescript <6.1.0, so `npm ci` fails with ERESOLVE on
+        # newer versions. Remove once typescript-eslint supports TypeScript 7.
+      - dependency-name: "typescript"
+        versions: [">=6.1.0"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
